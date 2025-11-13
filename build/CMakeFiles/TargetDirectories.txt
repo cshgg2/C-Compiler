@@ -1,0 +1,7 @@
+/home/cshgg2/ubuntu/02-EXPR-COMPILER/build/CMakeFiles/intrinsics_gen.dir
+/home/cshgg2/ubuntu/02-EXPR-COMPILER/build/CMakeFiles/omp_gen.dir
+/home/cshgg2/ubuntu/02-EXPR-COMPILER/build/CMakeFiles/acc_gen.dir
+/home/cshgg2/ubuntu/02-EXPR-COMPILER/build/CMakeFiles/RISCVTargetParserTableGen.dir
+/home/cshgg2/ubuntu/02-EXPR-COMPILER/build/CMakeFiles/llvm_expr.dir
+/home/cshgg2/ubuntu/02-EXPR-COMPILER/build/CMakeFiles/edit_cache.dir
+/home/cshgg2/ubuntu/02-EXPR-COMPILER/build/CMakeFiles/rebuild_cache.dir

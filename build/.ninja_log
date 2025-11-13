@@ -1,0 +1,7 @@
+# ninja log v5
+1	328	1760889898734665689	CMakeFiles/llvm_expr.dir/lexer.cc.o	bffd028495078f13
+3197	6993	1762524256745021873	CMakeFiles/llvm_expr.dir/codegen.cc.o	a3450d4b4f25c1f7
+46	4191	1762524253935039339	CMakeFiles/llvm_expr.dir/main.cc.o	d19d5cdbc695b18a
+6993	7364	1762524257115015309	../bin/llvm_expr	2c715ce5cdbfe255
+47	1783	1762524251535028589	CMakeFiles/llvm_expr.dir/parser.cc.o	c8012092fb727f8b
+1784	3196	1762524252945034773	CMakeFiles/llvm_expr.dir/printVisitor.cc.o	970a3500a9820bf7

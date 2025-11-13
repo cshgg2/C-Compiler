@@ -1,0 +1,27 @@
+[
+{
+  "directory": "/home/cshgg2/ubuntu/02-EXPR-COMPILER/build",
+  "command": "/usr/bin/g++ -DGTEST_HAS_RTTI=0 -I/home/cshgg2/ubuntu/llvm_project_1706/llvm_install_dir/include  -fno-rtti -g   -D_GNU_SOURCE -D__STDC_CONSTANT_MACROS -D__STDC_FORMAT_MACROS -D__STDC_LIMIT_MACROS  -fno-exceptions -funwind-tables -fno-rtti -o CMakeFiles/llvm_expr.dir/main.cc.o -c /home/cshgg2/ubuntu/02-EXPR-COMPILER/main.cc",
+  "file": "/home/cshgg2/ubuntu/02-EXPR-COMPILER/main.cc"
+},
+{
+  "directory": "/home/cshgg2/ubuntu/02-EXPR-COMPILER/build",
+  "command": "/usr/bin/g++ -DGTEST_HAS_RTTI=0 -I/home/cshgg2/ubuntu/llvm_project_1706/llvm_install_dir/include  -fno-rtti -g   -D_GNU_SOURCE -D__STDC_CONSTANT_MACROS -D__STDC_FORMAT_MACROS -D__STDC_LIMIT_MACROS  -fno-exceptions -funwind-tables -fno-rtti -o CMakeFiles/llvm_expr.dir/lexer.cc.o -c /home/cshgg2/ubuntu/02-EXPR-COMPILER/lexer.cc",
+  "file": "/home/cshgg2/ubuntu/02-EXPR-COMPILER/lexer.cc"
+},
+{
+  "directory": "/home/cshgg2/ubuntu/02-EXPR-COMPILER/build",
+  "command": "/usr/bin/g++ -DGTEST_HAS_RTTI=0 -I/home/cshgg2/ubuntu/llvm_project_1706/llvm_install_dir/include  -fno-rtti -g   -D_GNU_SOURCE -D__STDC_CONSTANT_MACROS -D__STDC_FORMAT_MACROS -D__STDC_LIMIT_MACROS  -fno-exceptions -funwind-tables -fno-rtti -o CMakeFiles/llvm_expr.dir/parser.cc.o -c /home/cshgg2/ubuntu/02-EXPR-COMPILER/parser.cc",
+  "file": "/home/cshgg2/ubuntu/02-EXPR-COMPILER/parser.cc"
+},
+{
+  "directory": "/home/cshgg2/ubuntu/02-EXPR-COMPILER/build",
+  "command": "/usr/bin/g++ -DGTEST_HAS_RTTI=0 -I/home/cshgg2/ubuntu/llvm_project_1706/llvm_install_dir/include  -fno-rtti -g   -D_GNU_SOURCE -D__STDC_CONSTANT_MACROS -D__STDC_FORMAT_MACROS -D__STDC_LIMIT_MACROS  -fno-exceptions -funwind-tables -fno-rtti -o CMakeFiles/llvm_expr.dir/printVisitor.cc.o -c /home/cshgg2/ubuntu/02-EXPR-COMPILER/printVisitor.cc",
+  "file": "/home/cshgg2/ubuntu/02-EXPR-COMPILER/printVisitor.cc"
+},
+{
+  "directory": "/home/cshgg2/ubuntu/02-EXPR-COMPILER/build",
+  "command": "/usr/bin/g++ -DGTEST_HAS_RTTI=0 -I/home/cshgg2/ubuntu/llvm_project_1706/llvm_install_dir/include  -fno-rtti -g   -D_GNU_SOURCE -D__STDC_CONSTANT_MACROS -D__STDC_FORMAT_MACROS -D__STDC_LIMIT_MACROS  -fno-exceptions -funwind-tables -fno-rtti -o CMakeFiles/llvm_expr.dir/codegen.cc.o -c /home/cshgg2/ubuntu/02-EXPR-COMPILER/codegen.cc",
+  "file": "/home/cshgg2/ubuntu/02-EXPR-COMPILER/codegen.cc"
+}
+]
